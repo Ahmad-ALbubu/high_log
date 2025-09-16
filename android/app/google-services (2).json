@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "938869942018",
+    "project_id": "linked-pro-new",
+    "storage_bucket": "linked-pro-new.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938869942018:android:10988d1e44601734ce841b",
+        "android_client_info": {
+          "package_name": "com.example.high_log"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "938869942018-04h3nsrql529skjjq282rai2qeojh7qa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaC_4FjPRqoYp5KOCi7pYPPAT8Fva3glM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "938869942018-04h3nsrql529skjjq282rai2qeojh7qa.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "938869942018-06r1c4k1hafeagpk10c8asls3ua9sdns.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.highLog"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938869942018:android:b03cb8086595ebdbce841b",
+        "android_client_info": {
+          "package_name": "com.example.new_linked_pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "938869942018-04h3nsrql529skjjq282rai2qeojh7qa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaC_4FjPRqoYp5KOCi7pYPPAT8Fva3glM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "938869942018-04h3nsrql529skjjq282rai2qeojh7qa.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "938869942018-06r1c4k1hafeagpk10c8asls3ua9sdns.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.highLog"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
